@@ -70,7 +70,7 @@
 <div class="login-box">
     <div class="login-logo">
         <div class="lume-session-logo">L</div><br>
-        <a href='{{ route('index')  }}'><b>LuMe</b> CRM</a> </div>
+        <a href='{{ route('index')  }}'><b>Nex</b> CRM</a> </div>
     @yield('content')
 
 

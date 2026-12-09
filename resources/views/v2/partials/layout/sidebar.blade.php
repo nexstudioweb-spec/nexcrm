@@ -4,10 +4,10 @@
         <!--begin::Brand Link-->
         <a href="{{route('index') }}" class="brand-link">
             <!--begin::Brand Image-->
-            <span class="lume-logo-icon">L</span>
+            <span class="lume-logo-icon">N</span>
             <!--end::Brand Image-->
             <!--begin::Brand Text-->
-            <span class="brand-text fw-light">LuMe <strong>CRM</strong></span>
+            <span class="brand-text fw-light">Nex <strong>CRM</strong></span>
             <!--end::Brand Text-->
         </a>
         <!--end::Brand Link-->

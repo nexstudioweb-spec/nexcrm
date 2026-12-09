@@ -63,10 +63,10 @@
             {{ $pageTitle }} »
         @endif
 
-        @if($title !== 'LuMe CRM')
+        @if($title !== 'Nex CRM')
             {{ $title }} »
         @endif
-        LuMe CRM
+        Nex CRM
     </title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">

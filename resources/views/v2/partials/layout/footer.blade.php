@@ -11,6 +11,6 @@
     </div>
     <!--end::To the end-->
     <!--begin::Copyright-->
-    <strong>LuMe CRM</strong> &copy; LuMe Studios
+    <strong>Nex CRM</strong> &copy; Nex Studio
     <!--end::Copyright-->
 </footer>
