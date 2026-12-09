@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "nexcrm",
+      "runtimeExecutable": "C:/Users/NISHAF/OneDrive/Documents/Copy CRM/start-nexcrm.bat",
+      "runtimeArgs": [],
+      "port": 8000
+    }
+  ]
+}
