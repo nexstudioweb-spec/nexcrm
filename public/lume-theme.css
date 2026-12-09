@@ -85,12 +85,14 @@ body.skin-firefly-iii {
 body .fa, body .fas, body .far, body .fab, body .fal,
 body i[class*="fa-"], body i[class^="fa-"],
 body i.fa, body span.fa, body em.fa,
-body .glyphicon {
-  font-family: "Font Awesome 6 Free", "Font Awesome 5 Free", "FontAwesome", "Glyphicons Halflings" !important;
+body .glyphicon,
+body [class*="fa-"]::before, body .fa::before {
+  font-family: "Font Awesome 7 Free", "Font Awesome 6 Free", "Font Awesome 5 Free", "FontAwesome", "Glyphicons Halflings" !important;
 }
 
-body .fab, body i.fab, body [class*="fa-brand"] {
-  font-family: "Font Awesome 6 Brands", "Font Awesome 5 Brands" !important;
+body .fab, body i.fab, body [class*="fa-brand"],
+body .fab::before, body .fa-brands::before {
+  font-family: "Font Awesome 7 Brands", "Font Awesome 6 Brands", "Font Awesome 5 Brands" !important;
 }
 
 /* ============================================
@@ -209,7 +211,7 @@ body .main-header .logo-lg {
 }
 
 body .main-header .logo-lg::before {
-  content: "L";
+  content: "N";
   display: inline-flex;
   align-items: center;
   justify-content: center;
