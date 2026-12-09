@@ -86,7 +86,8 @@ body .fa, body .fas, body .far, body .fab, body .fal,
 body i[class*="fa-"], body i[class^="fa-"],
 body i.fa, body span.fa, body em.fa,
 body .glyphicon,
-body [class*="fa-"]::before, body .fa::before {
+body [class*="fa-"]::before, body .fa::before,
+body .sidebar-toggle::before {
   font-family: "Font Awesome 7 Free", "Font Awesome 6 Free", "Font Awesome 5 Free", "FontAwesome", "Glyphicons Halflings" !important;
 }
 
@@ -727,9 +728,10 @@ body .btn-primary:hover,
 body .btn-info:hover,
 body .btn-primary:focus,
 body .btn-info:focus {
-  background: #2a2924 !important;
-  border-color: #2a2924 !important;
-  color: #ffffff !important;
+  background: var(--lume-accent) !important;
+  border-color: var(--lume-accent) !important;
+  color: var(--lume-accent-text) !important;
+  filter: brightness(0.9);
 }
 
 body .btn-default {
@@ -748,7 +750,14 @@ body .btn-default:focus {
 body .btn-success {
   background: var(--lume-text) !important;
   border-color: var(--lume-text) !important;
-  color: #ffffff !important;
+  color: var(--lume-bg) !important;
+}
+
+body .btn-success:hover,
+body .btn-success:focus {
+  background: var(--lume-text) !important;
+  color: var(--lume-bg) !important;
+  filter: brightness(0.9);
 }
 
 body .btn-danger {
@@ -1804,3 +1813,46 @@ body .popover { background: var(--lume-surface) !important; border-color: var(--
 body .popover-header { background: var(--lume-surface-2) !important; color: var(--lume-text) !important; border-bottom-color: var(--lume-border) !important; }
 body .popover-body { color: var(--lume-text) !important; }
 body .tooltip .tooltip-inner { background: var(--lume-accent) !important; color: var(--lume-accent-text) !important; }
+
+/* ============================================
+   Layout fixes (Nex CRM)
+   ============================================ */
+/* Wide tables scroll inside their box instead of spilling out of it */
+body .box-body {
+  overflow-x: auto;
+}
+/* Long headings in narrow side boxes wrap instead of being cut off */
+body .box-header .box-title {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+/* Search words on the search page: readable in the dark theme */
+body .search-word {
+  background: var(--lume-surface-2) !important;
+  color: var(--lume-text) !important;
+  border: 1px solid var(--lume-border) !important;
+}
+/* Help tour (intro.js): keep the highlighted area dark so its text stays readable */
+body .introjs-helperLayer {
+  background: transparent !important;
+  border: 2px solid var(--lume-text-secondary) !important;
+  box-shadow: 0 0 0 5000px rgba(0, 0, 0, 0.55) !important;
+}
+body .introjs-overlay {
+  opacity: 0 !important;
+}
+body .introjs-tooltip {
+  background: var(--lume-surface) !important;
+  color: var(--lume-text) !important;
+  border: 1px solid var(--lume-border-strong) !important;
+}
+body .introjs-arrow.top { border-bottom-color: var(--lume-surface) !important; }
+body .introjs-arrow.bottom { border-top-color: var(--lume-surface) !important; }
+body .introjs-arrow.left { border-right-color: var(--lume-surface) !important; }
+body .introjs-arrow.right { border-left-color: var(--lume-surface) !important; }
+body .introjs-button {
+  background: var(--lume-surface-2) !important;
+  color: var(--lume-text) !important;
+  border: 1px solid var(--lume-border-strong) !important;
+  text-shadow: none !important;
+}

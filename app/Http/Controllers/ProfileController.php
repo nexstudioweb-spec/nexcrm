@@ -206,7 +206,7 @@ final class ProfileController extends Controller
             /** @var ClientRepository $repository */
             $repository = app(ClientRepository::class);
             $name       = sprintf('%s Personal Access Grant Client', config('app.name'));
-            $repository->createPersonalAccessClient(null, $name, 'http://localhost');
+            $repository->createPersonalAccessGrantClient($name);
         }
 
         $accessToken    = Preferences::get('access_token');

@@ -63,7 +63,7 @@
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     @vite(['src/sass/app.scss'])
-    <link rel="stylesheet" href="/lume-theme.css">
+    <link rel="stylesheet" href="/lume-theme.css?v=6">
 </head>
 
 <body class="login-page bg-body-secondary">

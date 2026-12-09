@@ -44,7 +44,7 @@ class AppServiceProvider extends ServiceProvider
     public function boot(): void
     {
         Schema::defaultStringLength(191);
-        // Passport::$clientUuids = false;
+        Passport::$clientUuids = false; // oauth_clients.id is an integer column
         Response::macro('api', function (array $value) {
             $headers = ['Cache-Control' => 'no-store'];
             $uuid    = (string) request()->header('X-Trace-Id');
