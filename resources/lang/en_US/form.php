@@ -4,7 +4,7 @@
  * form.php
  * Copyright (c) 2019 james@firefly-iii.org
  *
- * This file is part of Nex CRM (https://github.com/firefly-iii).
+ * This file is part of NexMoney (https://github.com/firefly-iii).
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as
@@ -155,7 +155,7 @@ return [
     'delete_link_type'            => 'Delete link type ":name"',
     'delete_user'                 => 'Delete user ":email"',
     'delete_recurring'            => 'Delete recurring transaction ":title"',
-    'user_areYouSure'             => 'If you delete user ":email", everything will be gone. There is no undo, undelete or anything. If you delete yourself, you will lose access to this instance of Nex CRM.',
+    'user_areYouSure'             => 'If you delete user ":email", everything will be gone. There is no undo, undelete or anything. If you delete yourself, you will lose access to this instance of NexMoney.',
     'attachment_areYouSure'       => 'Are you sure you want to delete the attachment named ":name"?',
     'account_areYouSure'          => 'Are you sure you want to delete the account named ":name"?',
     'account_areYouSure_js'       => 'Are you sure you want to delete the account named "{name}"?',
@@ -175,7 +175,7 @@ return [
     'tag_areYouSure'              => 'Are you sure you want to delete the tag ":tag"?',
     'journal_link_areYouSure'     => 'Are you sure you want to delete the link between <a href=":source_link">:source</a> and <a href=":destination_link">:destination</a>?',
     'linkType_areYouSure'         => 'Are you sure you want to delete the link type ":name" (":inward" / ":outward")?',
-    'permDeleteWarning'           => 'Deleting stuff from Nex CRM is permanent and cannot be undone.',
+    'permDeleteWarning'           => 'Deleting stuff from NexMoney is permanent and cannot be undone.',
     'mass_make_selection'         => 'You can still prevent items from being deleted by removing the checkbox.',
     'delete_all_permanently'      => 'Delete selected permanently',
     'update_all_journals'         => 'Update these transactions',
@@ -233,7 +233,7 @@ return [
     'fints_username'              => 'Username',
     'fints_password'              => 'PIN / Password',
     'fints_account'               => 'FinTS account',
-    'local_account'               => 'Nex CRM account',
+    'local_account'               => 'NexMoney account',
 
     'from_date'                   => 'Date from',
     'to_date'                     => 'Date to',

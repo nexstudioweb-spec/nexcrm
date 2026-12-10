@@ -1,5 +1,5 @@
 /* ============================================
-   LuMe CRM — Definitive Theme v3
+   NexMoney — Definitive Theme v3
    by LuMe Studios
    Claude-inspired typography & B&W aesthetic
    ============================================ */
@@ -1815,7 +1815,7 @@ body .popover-body { color: var(--lume-text) !important; }
 body .tooltip .tooltip-inner { background: var(--lume-accent) !important; color: var(--lume-accent-text) !important; }
 
 /* ============================================
-   Layout fixes (Nex CRM)
+   Layout fixes (NexMoney)
    ============================================ */
 /* Wide tables scroll inside their box instead of spilling out of it */
 body .box-body {

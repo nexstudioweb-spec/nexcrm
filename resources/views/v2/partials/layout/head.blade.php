@@ -63,10 +63,10 @@
             {{ $pageTitle }} »
         @endif
 
-        @if($title !== 'Nex CRM')
+        @if($title !== 'NexMoney')
             {{ $title }} »
         @endif
-        Nex CRM
+        NexMoney
     </title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">

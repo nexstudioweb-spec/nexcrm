@@ -18,11 +18,11 @@
         {% if subTitle and not pageTitle %}
             {{ subTitle }} »
         {% endif %}
-        {% if title != "Nex CRM" %}
+        {% if title != "NexMoney" %}
             {{ title }} »
         {% endif %}
 
-        Nex CRM
+        NexMoney
 
     </title>
     <meta content='width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no' name='viewport'>
@@ -82,7 +82,7 @@
     {# Any local custom CSS.  #}
     {% block styles %}{% endblock %}
 
-    {# Nex CRM Theme — LOADED LAST to override everything #}
+    {# NexMoney Theme — LOADED LAST to override everything #}
     <link href="/lume-theme.css?v=6" rel="stylesheet" type="text/css">
     <!--[if lt IE 9]>
     <script src="v1/js/lib/html5shiv.min.js?v={{ FF_BUILD_TIME }}" nonce="{{ JS_NONCE }}"></script>
@@ -106,7 +106,7 @@
             {# mini logo for sidebar mini 50x50 pixels #}
             <span class="logo-mini">L</span>
             {# logo for regular state and mobile devices #}
-            <span class="logo-lg"><strong>Nex</strong> CRM</span>
+            <span class="logo-lg"><strong>Nex</strong>Money</span>
         </a>
 
         <nav class="navbar navbar-static-top" role="navigation">
@@ -194,7 +194,7 @@
             <b class="hidden-xs">{{ 'version'|_ }}</b> <a
                 href="{{ route('debug') }}">{{ Config.get('firefly.version') }}</a>
         </div>
-        <strong>Nex CRM</strong>
+        <strong>NexMoney</strong>
         <small class="text-muted">&copy; Nex Studio</small>
         {% if FF_IS_ALPHA %}<small class="text-danger hidden-xs"><br>{{ 'is_alpha_warning'|_ }}</small>{% endif %}
         {% if FF_IS_BETA %}<small class="text-warning hidden-xs"><br>{{ 'is_beta_warning'|_ }}</small>{% endif %}

@@ -193,7 +193,7 @@ return [
         'locale'             => 'equal',
         'convertToPrimary'   => false,
     ],
-    'default_currency'                     => 'EUR',
+    'default_currency'                     => envDefaultWhenEmpty(env('DEFAULT_CURRENCY'), 'INR'),
     'default_language'                     => envDefaultWhenEmpty(env('DEFAULT_LANGUAGE'), 'en_US'),
     'default_locale'                       => envDefaultWhenEmpty(env('DEFAULT_LOCALE'), 'equal'),
 

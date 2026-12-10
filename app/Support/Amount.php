@@ -314,7 +314,7 @@ class Amount
 
     public function getSystemCurrency(): TransactionCurrency
     {
-        return TransactionCurrency::whereNull('deleted_at')->where('code', 'EUR')->first();
+        return TransactionCurrency::whereNull('deleted_at')->where('code', config('firefly.default_currency', 'INR'))->first();
     }
 
     public function getTransactionCurrencyByCode(string $code): TransactionCurrency

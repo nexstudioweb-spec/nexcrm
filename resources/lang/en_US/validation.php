@@ -4,7 +4,7 @@
  * validation.php
  * Copyright (c) 2019 james@firefly-iii.org
  *
- * This file is part of Nex CRM (https://github.com/firefly-iii).
+ * This file is part of NexMoney (https://github.com/firefly-iii).
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as
@@ -44,8 +44,8 @@ return [
     'bad_webhook_combination'         => 'Webhook trigger ":trigger" cannot be combined with webhook response ":response".',
     'unknown_webhook_trigger'         => 'Unknown webhook trigger ":trigger".',
     'only_any_trigger'                => 'If you select the "Any event"-trigger, you may not select any other triggers.',
-    'bad_type_source'                 => 'Nex CRM can\'t determine the transaction type based on this source account.',
-    'bad_type_destination'            => 'Nex CRM can\'t determine the transaction type based on this destination account.',
+    'bad_type_source'                 => 'NexMoney can\'t determine the transaction type based on this source account.',
+    'bad_type_destination'            => 'NexMoney can\'t determine the transaction type based on this destination account.',
     'missing_where'                   => 'Array is missing "where"-clause',
     'missing_update'                  => 'Array is missing "update"-clause',
     'invalid_where_key'               => 'JSON contains an invalid key for the "where"-clause',

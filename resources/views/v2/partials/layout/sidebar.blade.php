@@ -7,7 +7,7 @@
             <span class="lume-logo-icon">N</span>
             <!--end::Brand Image-->
             <!--begin::Brand Text-->
-            <span class="brand-text fw-light">Nex <strong>CRM</strong></span>
+            <span class="brand-text fw-light">Nex<strong>Money</strong></span>
             <!--end::Brand Text-->
         </a>
         <!--end::Brand Link-->

@@ -11,6 +11,6 @@
     </div>
     <!--end::To the end-->
     <!--begin::Copyright-->
-    <strong>Nex CRM</strong> &copy; Nex Studio
+    <strong>NexMoney</strong> &copy; Nex Studio
     <!--end::Copyright-->
 </footer>

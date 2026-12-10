@@ -1,0 +1,76 @@
+# NexMoney on Render: one web service plus a PostgreSQL database.
+# On render.com choose New > Blueprint and pick this repository.
+# Render asks for the values marked "sync: false" when you create it.
+services:
+  - type: web
+    name: nexmoney
+    runtime: docker
+    plan: starter
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      # Exactly 32 random letters and numbers. Never change it once clients have data.
+      - key: APP_KEY
+        sync: false
+      # Your site address, for example https://nexmoney.onrender.com
+      - key: APP_URL
+        sync: false
+      - key: APP_NAME
+        value: NexMoney
+      - key: APP_ENV
+        value: production
+      - key: SITE_OWNER
+        sync: false
+      - key: TZ
+        value: Asia/Kolkata
+      - key: DEFAULT_CURRENCY
+        value: INR
+      - key: DEFAULT_LANGUAGE
+        value: en_US
+      - key: TRUSTED_PROXIES
+        value: "**"
+      - key: DB_CONNECTION
+        value: pgsql
+      - key: DB_HOST
+        fromDatabase:
+          name: nexmoney-db
+          property: host
+      - key: DB_PORT
+        fromDatabase:
+          name: nexmoney-db
+          property: port
+      - key: DB_DATABASE
+        fromDatabase:
+          name: nexmoney-db
+          property: database
+      - key: DB_USERNAME
+        fromDatabase:
+          name: nexmoney-db
+          property: user
+      - key: DB_PASSWORD
+        fromDatabase:
+          name: nexmoney-db
+          property: password
+      # Email, so clients can reset passwords and receive invites.
+      # For Gmail: MAIL_HOST smtp.gmail.com, MAIL_PORT 587, MAIL_ENCRYPTION tls,
+      # MAIL_USERNAME your Gmail address, MAIL_PASSWORD a Gmail "app password".
+      - key: MAIL_MAILER
+        value: smtp
+      - key: MAIL_HOST
+        sync: false
+      - key: MAIL_PORT
+        value: "587"
+      - key: MAIL_ENCRYPTION
+        value: tls
+      - key: MAIL_USERNAME
+        sync: false
+      - key: MAIL_PASSWORD
+        sync: false
+      - key: MAIL_FROM
+        sync: false
+
+databases:
+  - name: nexmoney-db
+    plan: basic-256mb
+    databaseName: nexmoney
+    user: nexmoney

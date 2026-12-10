@@ -4,7 +4,7 @@
  * email.php
  * Copyright (c) 2019 james@firefly-iii.org
  *
- * This file is part of Nex CRM (https://github.com/firefly-iii).
+ * This file is part of NexMoney (https://github.com/firefly-iii).
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as
@@ -26,28 +26,28 @@ return [
     // common items
     'greeting'                                   => 'Hi there,',
     'closing'                                    => 'Beep boop,',
-    'signature'                                  => 'The Nex CRM Mail Robot',
+    'signature'                                  => 'The NexMoney Mail Robot',
     'footer_ps'                                  => 'PS: This message was sent because a request from IP :ipAddress triggered it.',
 
     // admin test
-    'admin_test_subject'                         => 'A test message from your Nex CRM installation',
-    'admin_test_body'                            => 'This is a test message from your Nex CRM instance. It was sent to :email.',
-    'admin_test_message'                         => 'This is a test message from your Nex CRM instance over channel ":channel".',
-    'admin_test_link'                            => 'The following link should point to your Nex CRM installation. It should be correctly adorned with "http" or "https". If not, please set your `APP_URL` environment variable: [:link](:link)',
-    'firefly_iii_url'                            => 'Nex CRM',
+    'admin_test_subject'                         => 'A test message from your NexMoney installation',
+    'admin_test_body'                            => 'This is a test message from your NexMoney instance. It was sent to :email.',
+    'admin_test_message'                         => 'This is a test message from your NexMoney instance over channel ":channel".',
+    'admin_test_link'                            => 'The following link should point to your NexMoney installation. It should be correctly adorned with "http" or "https". If not, please set your `APP_URL` environment variable: [:link](:link)',
+    'firefly_iii_url'                            => 'NexMoney',
 
     // invite
     'invitation_created_subject'                 => 'An invitation has been created',
     'invitation_created_body'                    => 'Admin user ":email" created a user invitation which can be used by whoever is behind email address ":invitee". The invite will be valid for 48hrs.',
-    'invite_user_subject'                        => 'You\'ve been invited to create a Nex CRM account.',
-    'invitation_introduction'                    => 'You\'ve been invited to create a Nex CRM account on **:host**. Nex CRM  is a personal, self-hosted, private personal finance manager. All the cool kids are using it.',
+    'invite_user_subject'                        => 'You\'ve been invited to create a NexMoney account.',
+    'invitation_introduction'                    => 'You\'ve been invited to create a NexMoney account on **:host**. NexMoney  is a personal, self-hosted, private personal finance manager. All the cool kids are using it.',
     'invitation_invited_by'                      => 'You\'ve been invited by ":admin" and this invitation was sent to ":invitee". That\'s you, right?',
-    'invitation_url'                             => 'The invitation is valid for 48 hours and can be redeemed by surfing to [Nex CRM](:url). Enjoy!',
+    'invitation_url'                             => 'The invitation is valid for 48 hours and can be redeemed by surfing to [NexMoney](:url). Enjoy!',
 
     // new IP
-    'login_from_new_ip'                          => 'New login on Nex CRM',
-    'slack_login_from_new_ip'                    => 'New Nex CRM login from IP :ip (:host)',
-    'new_ip_body'                                => 'Nex CRM detected a new login on your account from an unknown IP address. If you never logged in from the IP address below, or it has been more than six months ago, Nex CRM will warn you.',
+    'login_from_new_ip'                          => 'New login on NexMoney',
+    'slack_login_from_new_ip'                    => 'New NexMoney login from IP :ip (:host)',
+    'new_ip_body'                                => 'NexMoney detected a new login on your account from an unknown IP address. If you never logged in from the IP address below, or it has been more than six months ago, NexMoney will warn you.',
     'new_ip_warning'                             => 'If you recognize this IP address or the login, you can ignore this message. If you didn\'t login, of if you have no idea what this is about, verify your password security, change it, and log out all other sessions. To do this, go to your profile page. Of course you have 2FA enabled already, right? Stay safe!',
     'ip_address'                                 => 'IP address',
     'host_name'                                  => 'Host',
@@ -56,63 +56,63 @@ return [
 
     // access token created
     'access_token_created_subject'               => 'A new access token was created',
-    'access_token_created_body'                  => 'Somebody (hopefully you) just created a new Nex CRM API Access Token for your user account.',
-    'access_token_created_explanation'           => 'With this token, they can access **all** of your financial records through the Nex CRM API.',
+    'access_token_created_body'                  => 'Somebody (hopefully you) just created a new NexMoney API Access Token for your user account.',
+    'access_token_created_explanation'           => 'With this token, they can access **all** of your financial records through the NexMoney API.',
     'access_token_created_revoke'                => 'If this wasn\'t you, please revoke this token as soon as possible at :url',
 
     // unknown user login attempt
     'unknown_user_subject'                       => 'An unknown user tried to log in',
-    'unknown_user_body'                          => 'An unknown user (`:ip`) tried to log in to Nex CRM. The email address they used was `:address`.',
+    'unknown_user_body'                          => 'An unknown user (`:ip`) tried to log in to NexMoney. The email address they used was `:address`.',
     'unknown_user_message'                       => 'The email address they (`:ip`) used was `:address`.',
 
     // known user login attempt
-    'failed_login_subject'                       => 'Nex CRM detected a failed login attempt',
-    'failed_login_body'                          => 'Nex CRM detected that somebody (you?) failed to login with your account `:email`. Please verify that this was you.',
-    'failed_login_message'                       => 'A failed login attempt (`:ip`) on your Nex CRM account `:email` was detected.',
+    'failed_login_subject'                       => 'NexMoney detected a failed login attempt',
+    'failed_login_body'                          => 'NexMoney detected that somebody (you?) failed to login with your account `:email`. Please verify that this was you.',
+    'failed_login_message'                       => 'A failed login attempt (`:ip`) on your NexMoney account `:email` was detected.',
     'failed_login_warning'                       => 'If you recognize this IP address or the login attempt, you can ignore this message. If you didn\'t try to login, of if you have no idea what this is about, verify your password security, change it, and log out all other sessions. To do this, go to your profile page. Of course you have 2FA enabled already, right? Stay safe!',
 
     // registered
-    'registered_subject'                         => 'Welcome to Nex CRM!',
+    'registered_subject'                         => 'Welcome to NexMoney!',
     'registered_subject_admin'                   => 'A new user has registered',
     'admin_new_user_registered'                  => 'A new user has registered. User **:email** was given user ID #:id.',
-    'registered_welcome'                         => 'Welcome to [Nex CRM](:address). Your registration has made it, and this email is here to confirm it. Yay!',
+    'registered_welcome'                         => 'Welcome to [NexMoney](:address). Your registration has made it, and this email is here to confirm it. Yay!',
     'registered_pw'                              => 'If you have forgotten your password already, please reset it using [the password reset tool](:address/password/reset).',
     'registered_help'                            => 'There is a help-icon in the top right corner of each page. If you need help, click it!',
     'registered_closing'                         => 'Enjoy!',
-    'registered_firefly_iii_link'                => 'Nex CRM:',
+    'registered_firefly_iii_link'                => 'NexMoney:',
     'registered_pw_reset_link'                   => 'Password reset:',
     'registered_doc_link'                        => 'Documentation:',
 
     // new version
-    'new_version_email_subject'                  => 'A new Nex CRM version is available',
+    'new_version_email_subject'                  => 'A new NexMoney version is available',
 
     // email change
-    'email_change_subject'                       => 'Your Nex CRM email address has changed',
-    'email_change_body_to_new'                   => 'You or somebody with access to your Nex CRM account has changed your email address. If you did not expect this message, please ignore and delete it.',
-    'email_change_body_to_old'                   => 'You or somebody with access to your Nex CRM account has changed your email address. If you did not expect this to happen, you **must** follow the "undo"-link below to protect your account!',
+    'email_change_subject'                       => 'Your NexMoney email address has changed',
+    'email_change_body_to_new'                   => 'You or somebody with access to your NexMoney account has changed your email address. If you did not expect this message, please ignore and delete it.',
+    'email_change_body_to_old'                   => 'You or somebody with access to your NexMoney account has changed your email address. If you did not expect this to happen, you **must** follow the "undo"-link below to protect your account!',
     'email_change_ignore'                        => 'If you initiated this change, you may safely ignore this message.',
     'email_change_old'                           => 'The old email address was: :email',
     'email_change_old_strong'                    => 'The old email address was: **:email**',
     'email_change_new'                           => 'The new email address is: :email',
     'email_change_new_strong'                    => 'The new email address is: **:email**',
-    'email_change_instructions'                  => 'You cannot use Nex CRM until you confirm this change. Please follow the link below to do so.',
+    'email_change_instructions'                  => 'You cannot use NexMoney until you confirm this change. Please follow the link below to do so.',
     'email_change_undo_link'                     => 'To undo the change, follow this link:',
 
     // OAuth token created
     'oauth_created_subject'                      => 'A new OAuth client has been created',
-    'oauth_created_body'                         => 'Somebody (hopefully you) just created a new Nex CRM API OAuth Client for your user account. It\'s labeled ":name" and has callback URL `:url`.',
-    'oauth_created_explanation'                  => 'With this client, they can access **all** of your financial records through the Nex CRM API.',
+    'oauth_created_body'                         => 'Somebody (hopefully you) just created a new NexMoney API OAuth Client for your user account. It\'s labeled ":name" and has callback URL `:url`.',
+    'oauth_created_explanation'                  => 'With this client, they can access **all** of your financial records through the NexMoney API.',
     'oauth_created_undo'                         => 'If this wasn\'t you, please revoke this client as soon as possible at `:url`',
 
     // reset password
     'reset_pw_subject'                           => 'Your password reset request',
     'reset_pw_message'                           => 'You have received password reset instructions in your email. If this was you, please follow the instructions.',
     'reset_pw_instructions'                      => 'Somebody tried to reset your password. If it was you, please follow the link below to do so.',
-    'reset_pw_warning'                           => '**PLEASE** verify that the link actually goes to the Nex CRM you expect it to go!',
+    'reset_pw_warning'                           => '**PLEASE** verify that the link actually goes to the NexMoney you expect it to go!',
 
     // error
-    'error_subject'                              => 'Caught an error in Nex CRM',
-    'error_intro'                                => 'Nex CRM v:version ran into an error: <span style="font-family: monospace;">:errorMessage</span>.',
+    'error_subject'                              => 'Caught an error in NexMoney',
+    'error_intro'                                => 'NexMoney v:version ran into an error: <span style="font-family: monospace;">:errorMessage</span>.',
     'error_type'                                 => 'The error was of type ":class".',
     'error_timestamp'                            => 'The error occurred on/at: :time.',
     'error_location'                             => 'This error occurred in file "<span style="font-family: monospace;">:file</span>" on line :line with code :code.',
@@ -121,7 +121,7 @@ return [
     'error_ip'                                   => 'The IP address related to this error is: :ip',
     'error_url'                                  => 'URL is: :url',
     'error_user_agent'                           => 'User agent: :userAgent',
-    'error_stacktrace'                           => 'The full stacktrace is below. If you think this is a bug in Nex CRM, you can forward this message to <a href="mailto:james@firefly-iii.org?subject=I%20found%20a%20bug!">james@firefly-iii.org</a>. This can help fix the bug you just encountered.',
+    'error_stacktrace'                           => 'The full stacktrace is below. If you think this is a bug in NexMoney, you can forward this message to <a href="mailto:james@firefly-iii.org?subject=I%20found%20a%20bug!">james@firefly-iii.org</a>. This can help fix the bug you just encountered.',
     'error_github_html'                          => 'If you prefer, you can also open a new issue on <a href="https://github.com/firefly-iii/firefly-iii/issues">GitHub</a>.',
     'error_github_text'                          => 'If you prefer, you can also open a new issue on https://github.com/firefly-iii/firefly-iii/issues.',
     'error_stacktrace_below'                     => 'The full stacktrace is below:',
@@ -129,8 +129,8 @@ return [
     'error_post'                                 => 'This was submitted by the user:',
 
     // report new journals
-    'new_journals_subject'                       => 'Nex CRM has created a new transaction|Nex CRM has created :count new transactions',
-    'new_journals_header'                        => 'Nex CRM has created a transaction for you. You can find it in your Nex CRM installation:|Nex CRM has created :count transactions for you. You can find them in your Nex CRM installation:',
+    'new_journals_subject'                       => 'NexMoney has created a new transaction|NexMoney has created :count new transactions',
+    'new_journals_header'                        => 'NexMoney has created a transaction for you. You can find it in your NexMoney installation:|NexMoney has created :count transactions for you. You can find them in your NexMoney installation:',
 
     // subscription is overdue.
     'subscriptions_overdue_subject_multi'        => 'You have :count subscriptions that are overdue to be paid',
@@ -139,7 +139,7 @@ return [
     'subscriptions_overdue_warning_intro_multi'  => 'You have :count subscription(s) that are overdue to be paid. At the following date(s) a payment was expected, but it has not yet arrived.',
     'subscriptions_overdue_please_action_single' => 'Perhaps you have simply not linked a transaction to this subscription. In that case, please do so. You will NOT get another warning about this overdue subscription. A new warning will be sent out for the NEXT due payment.',
     'subscriptions_overdue_please_action_multi'  => 'Perhaps you have simply not linked a transaction to these subscriptions. In that case, please do so. You will NOT get another warning about these overdue subscriptions. A new warning will be sent out for the NEXT due payments.',
-    'subscriptions_overdue_outro'                => 'If you believe this message is wrong, please contact the Nex CRM developer. Thank you for using Nex CRM.',
+    'subscriptions_overdue_outro'                => 'If you believe this message is wrong, please contact the NexMoney developer. Thank you for using NexMoney.',
     // bill warning
     'bill_warning_subject_end_date'              => 'Your subscription ":name" is due to end in :diff days',
     'bill_warning_subject_now_end_date'          => 'Your subscription ":name" is due to end TODAY',
@@ -154,24 +154,24 @@ return [
     // user has enabled MFA
     'enabled_mfa_subject'                        => 'You have enabled multi-factor authentication',
     'enabled_mfa_slack'                          => 'You (:email) have enabled multi-factor authentication. Is this not correct? Check your settings!',
-    'have_enabled_mfa'                           => 'You have enabled multi-factor authentication on your Nex CRM account ":email". This means that you will need to use an authenticator app to log in from now on.',
-    'enabled_mfa_warning'                        => 'If you did not enable this, please contact your administrator immediately or check out the Nex CRM documentation.',
+    'have_enabled_mfa'                           => 'You have enabled multi-factor authentication on your NexMoney account ":email". This means that you will need to use an authenticator app to log in from now on.',
+    'enabled_mfa_warning'                        => 'If you did not enable this, please contact your administrator immediately or check out the NexMoney documentation.',
 
     'disabled_mfa_subject'                       => 'You have disabled multi-factor authentication!',
     'disabled_mfa_slack'                         => 'You (:email) have disabled multi-factor authentication. Is this not correct? Check your settings!',
-    'have_disabled_mfa'                          => 'You have disabled multi-factor authentication on your Nex CRM account ":email".',
-    'disabled_mfa_warning'                       => 'If you did not disable this, please contact your administrator immediately or check out the Nex CRM documentation.',
+    'have_disabled_mfa'                          => 'You have disabled multi-factor authentication on your NexMoney account ":email".',
+    'disabled_mfa_warning'                       => 'If you did not disable this, please contact your administrator immediately or check out the NexMoney documentation.',
 
     'new_backup_codes_subject'                   => 'You have generated new back-up codes',
-    'new_backup_codes_slack'                     => 'You (:email) have generated new back-up codes. These can be used to login to Nex CRM. Is this not correct? Check your settings!',
-    'new_backup_codes_intro'                     => 'You (:email) have generated new back-up codes. These can be used to login to Nex CRM if you lose access to your authenticator app.',
-    'new_backup_codes_warning'                   => 'Please store these codes in a safe place. If you lose them, you will not be able to log in to Nex CRM. If you did not do this, please contact your administrator immediately or check out the Nex CRM documentation.',
+    'new_backup_codes_slack'                     => 'You (:email) have generated new back-up codes. These can be used to login to NexMoney. Is this not correct? Check your settings!',
+    'new_backup_codes_intro'                     => 'You (:email) have generated new back-up codes. These can be used to login to NexMoney if you lose access to your authenticator app.',
+    'new_backup_codes_warning'                   => 'Please store these codes in a safe place. If you lose them, you will not be able to log in to NexMoney. If you did not do this, please contact your administrator immediately or check out the NexMoney documentation.',
 
     'used_backup_code_subject'                   => 'You have used a back-up code to login',
     'used_backup_code_slack'                     => 'You (:email) have used a back-up code to login',
 
-    'used_backup_code_intro'                     => 'You (:email) have used a back-up co    de to login to Nex CRM. You now have one less back-up code to login with. Please remove it from your list.',
-    'used_backup_code_warning'                   => 'If you did not do this, please contact your administrator immediately or check out the Nex CRM documentation.',
+    'used_backup_code_intro'                     => 'You (:email) have used a back-up co    de to login to NexMoney. You now have one less back-up code to login with. Please remove it from your list.',
+    'used_backup_code_warning'                   => 'If you did not do this, please contact your administrator immediately or check out the NexMoney documentation.',
 
     // few left:
     'mfa_few_backups_left_subject'               => 'You have only :count backup code(s) left!',
@@ -189,5 +189,5 @@ return [
     'mfa_many_failed_subject'                    => 'You have tried and failed to use multi-factor authentication :count times now!',
     'mfa_many_failed_slack'                      => 'You (:email) have tried and failed to use multi-factor authentication :count times now. Is this not correct? Check your settings!',
     'mfa_many_failed_attempts_intro'             => 'You (:email) have tried :count times to use a multi-factor authentication code, but these login attempts have failed. Are you sure you are using the right MFA code? Are you sure the time on the server is correct?',
-    'mfa_many_failed_attempts_warning'           => 'If you did not do this, please contact your administrator immediately or check out the Nex CRM documentation.',
+    'mfa_many_failed_attempts_warning'           => 'If you did not do this, please contact your administrator immediately or check out the NexMoney documentation.',
 ];

@@ -2,8 +2,8 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "nexcrm",
-      "runtimeExecutable": "C:/Users/NISHAF/OneDrive/Documents/Copy CRM/start-nexcrm.bat",
+      "name": "nexmoney",
+      "runtimeExecutable": "C:/Users/NISHAF/OneDrive/Documents/Copy CRM/start-nexmoney.bat",
       "runtimeArgs": [],
       "port": 8000
     }

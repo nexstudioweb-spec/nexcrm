@@ -1,4 +1,4 @@
-# Nex CRM: Firefly III 6.5.9 with Nex Studio branding.
+# NexMoney: Firefly III 6.5.9 with Nex Studio branding.
 # The base image is pinned to the same version as this code (config/firefly.php),
 # so its vendor/ libraries match. Our changed code is copied on top of it.
 FROM fireflyiii/core:version-6.5.9
